@@ -1,0 +1,12 @@
+{
+  "name": "Taşıt Tanıma İskonto Hesaplama",
+  "id": "tasit-tanima-iskonto",
+  "description": "Taşıt Tanıma sistemlerinde Shell ve Total için iskonto oranı hesaplama uygulaması.",
+  "entrypoint": "tasit-tanima-iskonto.html",
+  "icon": "🚗",
+  "category": "finance",
+  "author": "sucagli",
+  "tags": ["iskonto", "akaryakıt", "shell", "total", "finans", "hesaplama", "taşıt tanıma"],
+  "permissions": [],
+  "version": "1.0.0"
+}
